@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "id": "21cb",
+      "username": "ram",
+      "password": "ram@1",
+      "phone": "6738927490"
+    },
+    {
+      "id": "4000",
+      "username": "aditya",
+      "email": "aditya@gmailcom",
+      "password": "A@123",
+      "phone": "6782138909"
+    },
+    {
+      "id": "18cd",
+      "username": "tanya",
+      "email": "t@gmail.com",
+      "password": "t@123",
+      "phone": "6795432909"
+    }
+  ]
+}

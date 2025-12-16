@@ -1,0 +1,56 @@
+.page-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #4b6cb7, #6795f3);
+  font-family: 'Roboto', sans-serif;
+}
+
+.signup-card {
+  width: 320px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.signup-card h2 {
+  margin-bottom: 20px;
+  color: #182848;
+  font-size: 24px;
+}
+
+mat-form-field {
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+/* Compact rectangle fields */
+mat-form-field .mat-form-field-wrapper {
+  padding-bottom: 0;
+}
+
+mat-form-field .mat-form-field-flex {
+  height: 36px; /* Adjust this to make it taller or shorter */
+}
+
+mat-form-field input {
+  height: 100%;
+  padding: 0 10px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.signup-btn {
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.signup-btn:hover {
+  background-color: #365899;
+}
